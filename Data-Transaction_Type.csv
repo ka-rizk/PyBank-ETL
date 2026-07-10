@@ -1,0 +1,6 @@
+Transaction_Type_ID,Transaction_Type
+T0,Debit
+T1,Inter-account Transfer
+T2,Inter-bank Transfer
+T3,Virtual Account Transfer
+T4,Top-Up
